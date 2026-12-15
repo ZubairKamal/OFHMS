@@ -1,0 +1,5 @@
+bin/
+obj/
+.vs/
+UC.bak-step4/
+*.bak

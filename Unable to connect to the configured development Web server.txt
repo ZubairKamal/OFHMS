@@ -1,0 +1,12 @@
+
+netsh http add urlacl url=http://localhost:50133/ user=everyone
+
+---------------------------
+Microsoft Visual Studio
+---------------------------
+Unable to connect to the configured development Web server. 
+
+ 
+---------------------------
+OK   
+---------------------------

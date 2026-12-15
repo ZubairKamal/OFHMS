@@ -1,0 +1,133 @@
+﻿body
+{
+	margin: 0px;
+	background-color: #FFFFD4;
+	color: Black;
+	line-height: 1.2;
+	font-family: Tahoma;
+	font-size: 12px;
+	text-align: center;
+}
+.TableHeading1
+{
+	background-color: #ba3c01;
+	color: #FFD4AA;
+	font-family: Tahoma;
+	font-size: 12px;
+	text-align: left;
+}
+.TableHeading2
+{
+	background-color: #a39787;
+	color: #FFD4AA;
+	font-family: Tahoma;
+	font-size: 12px;
+	text-align: left;
+}
+.TableText
+{
+	background-color: #FFFFFF;
+	color: #FFD4AA;
+	font-family: Tahoma;
+	font-size: 12px;
+	text-align: left;
+}
+input
+{
+	font-family: Tahoma;
+	font-size: 12px;
+}
+.button
+{
+	background-color: #FFD4AA;
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #FFFFFF;
+	border: solid 1px #999999;
+	padding: 3px;
+	cursor: pointer;
+}
+.header
+{
+	background-color: #FFD4AA;
+	height: 45px;
+	width: 100%;
+	margin: auto;
+	position: fixed;
+}
+.heading
+{
+	font-family: Tahoma;
+	font-size: 18px;
+	color: #FFD4AA;
+	border-bottom: solid 1px #FFD4AA;
+}
+.heading2
+{
+	font-family: Tahoma;
+	font-size: 12px;
+	font-weight: bold;
+	color: #FFD4AA;
+}
+.validator
+{
+	font-family: Tahoma;
+	font-size: 16px;
+	color: #FF9900;
+}
+.message
+{
+	font-family: Tahoma;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: center;
+	background-color: #006666;
+	padding: 5px;
+	margin-bottom: 5px;
+	border: solid 1px #FFD4AA;
+}
+
+.rtbText
+{
+	color: #FFFFFF;
+}
+
+.rtbIn
+{
+	background-color: #FFD4AA;
+}
+
+.rtbMid
+{
+	background-color: #FFD4AA;
+}
+
+.rtbItem
+{
+	background-color: #FFD4AA;
+}
+
+.rtbBtn
+{
+	background-color: #FFD4AA;
+}
+
+.rtbWrap
+{
+	background-color: #FFD4AA;
+}
+
+.rtbOut
+{
+	background-color: #FFD4AA;
+}
+
+.rgRow
+{
+	background-color: #FFFFFF;
+}
+
+.rgAltRow
+{
+	background-color: #FFD4AA;
+}

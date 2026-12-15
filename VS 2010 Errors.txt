@@ -1,0 +1,55 @@
+---------------------------
+Microsoft Visual Studio
+---------------------------
+The 'VSTS for Database Professionals Sql Server Data-tier Application' package did not load correctly.
+
+The problem may have been caused by a configuration change or by the installation of another extension. You can get more information by running the application together with the /log parameter on the command line, and then examining the file 'C:\Users\Zubair Kamal\AppData\Roaming\Microsoft\VisualStudio\10.0\ActivityLog.xml'.
+
+Continue to show this error message?
+---------------------------
+Yes   No   
+---------------------------
+---------------------------
+Microsoft Visual Studio
+---------------------------
+The 'RadLangSvc.Package, RadLangSvc.VS, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91' package did not load correctly.
+
+The problem may have been caused by a configuration change or by the installation of another extension. You can get more information by running the application together with the /log parameter on the command line, and then examining the file 'C:\Users\Zubair Kamal\AppData\Roaming\Microsoft\VisualStudio\10.0\ActivityLog.xml'.
+
+Continue to show this error message?
+---------------------------
+Yes   No   
+---------------------------
+---------------------------
+Microsoft Visual Studio
+---------------------------
+The 'Language Package' package did not load correctly.
+
+The problem may have been caused by a configuration change or by the installation of another extension. You can get more information by running the application together with the /log parameter on the command line, and then examining the file 'C:\Users\Zubair Kamal\AppData\Roaming\Microsoft\VisualStudio\10.0\ActivityLog.xml'.
+
+Continue to show this error message?
+---------------------------
+Yes   No   
+---------------------------
+---------------------------
+Microsoft Visual Studio
+---------------------------
+The 'VSTS for Database Professionals Sql Server Data-tier Application' package did not load correctly.
+
+The problem may have been caused by a configuration change or by the installation of another extension. You can get more information by running the application together with the /log parameter on the command line, and then examining the file 'C:\Users\Zubair Kamal\AppData\Roaming\Microsoft\VisualStudio\10.0\ActivityLog.xml'.
+
+Continue to show this error message?
+---------------------------
+Yes   No   
+---------------------------
+---------------------------
+Microsoft Visual Studio
+---------------------------
+The 'Microsoft.Data.Entity.Design.BootstrapPackage.BootstrapPackage, Microsoft.Data.Entity.Design.BootstrapPackage, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' package did not load correctly.
+
+The problem may have been caused by a configuration change or by the installation of another extension. You can get more information by running the application together with the /log parameter on the command line, and then examining the file 'C:\Users\Zubair Kamal\AppData\Roaming\Microsoft\VisualStudio\10.0\ActivityLog.xml'.
+
+Continue to show this error message?
+---------------------------
+Yes   No   
+---------------------------

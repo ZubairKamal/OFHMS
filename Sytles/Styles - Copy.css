@@ -1,0 +1,143 @@
+﻿body
+{
+	margin: 0px;
+	color: Black;
+	line-height: 1.2;
+	font-family: Tahoma;
+	font-size: 12px;
+	text-align: center;
+}
+
+.header
+{
+	background: url(Images/header.jpg);
+	height: 45px;
+	width: 100%;
+	margin: auto;
+	position: fixed;
+}
+
+.heading
+{
+	font-family: Tahoma;
+	font-size: 18px;
+	color: #FFD4AA;
+	border-bottom: solid 1px #FFD4AA;
+}
+
+.bottomHeading
+{
+	font-family: Tahoma;
+	font-size: 12px;
+	font-style: italic;
+	color: #B94D0A;
+}
+
+.validator
+{
+	font-family: Tahoma;
+	font-size: 16px;
+	color: #E38443;
+}
+.message
+{
+	font-family: Tahoma;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: center;
+	background-color: #E38443;
+	padding: 5px;
+	margin-bottom: 5px;
+	border: solid 1px #E38443;
+}
+
+.loginHeader
+{
+	background: url(Images/header.jpg);
+	height: 45px;
+	width: 100%;
+}
+
+.loginHeading
+{
+	padding-right: 40px;
+	position:relative;
+	top:100px;
+	font-family: Tahoma;
+	font-size: 24px;
+	font-style:italic;
+	font-weight:bold;
+	color: #E38443;
+	border-bottom: solid 1px #E38443;
+}
+
+.loginTable
+{
+	padding: 40px;
+	margin-left: auto;
+	margin-right: auto;
+	border: solid thick #E38443;
+	position:relative;
+	top:200px;
+	width: 400px;
+	height: 110px;
+}
+
+.loginMessage
+{
+	position:relative;
+	top:300px;
+	font-family: Tahoma;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: center;
+	background-color: #E38443;
+	padding: 5px;
+	margin-bottom: 5px;
+	border: solid 1px #E38443;
+}
+
+.loginButton
+{
+	padding: 5px;
+	border:none; 
+	background-color: #E38443; 
+	font-size: 11px;
+	font-weight: bold;
+	font-style:italic;
+	position: relative;
+	top: 15px;
+	left: -2px;
+}
+
+.signOutButton
+{
+  text-decoration: none;
+  color: #B94D0A;
+}
+
+.featureHeading
+{
+	font-family: Tahoma;
+	font-size: 18px;
+	color: #FFD4AA;
+	position:fixed; 
+	top: 54px; 
+	left: 100px;
+
+}
+
+.footerHeading
+{
+  text-decoration: none;
+  font-style:italic;
+  color: #B94D0A;
+  font-size: 11px;
+  padding-right: 10px;
+}
+
+.MyGridClass .rgDataDiv
+{
+   /*height : auto !important;  used to override css specific rule*/
+  overflow: auto;
+}

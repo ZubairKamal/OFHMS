@@ -3,3 +3,8 @@ obj/
 .vs/
 UC.bak-step4/
 *.bak
+node_modules/
+web/dist/
+*.suo
+app/
+packages/

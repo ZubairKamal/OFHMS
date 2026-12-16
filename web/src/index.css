@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  /* Spec token names (vp-*) — aliases keep the earlier brand-* utilities working */
+  --color-vp-blue: var(--vp-blue);
+  --color-vp-cyan: var(--vp-cyan);
+  --color-vp-purple: var(--vp-purple);
+  --color-vp-magenta: var(--vp-magenta);
+  --color-vp-navy: var(--vp-navy-from);
+  --color-vp-navy-2: var(--vp-navy-to);
+  --color-vp-ink: var(--vp-ink);
+  --color-vp-muted: var(--vp-ink-muted);
+  --color-vp-line: var(--vp-line);
+  --color-vp-success: var(--vp-success);
+  --color-vp-warning: var(--vp-warning);
+  --color-vp-danger: var(--vp-danger);
+  --color-vp-info: var(--vp-info);
+
+  --color-brand-blue: var(--vp-blue);
+  --color-brand-cyan: var(--vp-cyan);
+  --color-brand-purple: var(--vp-purple);
+  --color-brand-magenta: var(--vp-magenta);
+  --color-navy-950: var(--vp-navy-to);
+  --color-navy-900: var(--vp-navy-from);
+  --color-navy-800: #12407f;
+  --color-navy-700: #1a56a8;
+  --color-blue-600: var(--vp-blue);
+  --color-blue-500: #3b8bf5;
+  --color-magenta-600: var(--vp-magenta);
+  --color-magenta-500: #e5488f;
+  --color-success: var(--vp-success);
+  --color-warning: var(--vp-warning);
+  --color-danger: var(--vp-danger);
+  --color-info: var(--vp-info);
+  --color-line: var(--vp-line);
+  --color-ink: var(--vp-ink);
+  --color-ink-muted: var(--vp-ink-muted);
+  --color-card: var(--vp-card-solid);
+
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+
+  --radius-card: var(--vp-radius-card);
+  --radius-control: var(--vp-radius-control);
+  --radius-pill: var(--vp-radius-pill);
+
+  --shadow-card: var(--vp-shadow-card);
+  --shadow-pop: var(--vp-shadow-pop);
+
+  --background-image-vp-grad: var(--vp-grad);
+  --background-image-vp-grad-soft: var(--vp-grad-soft);
+  --background-image-brand: var(--vp-grad);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--vp-ink);
+  background-color: var(--vp-bg);
+  /* Soft pink + blue curved corner washes from the mockups */
+  background-image:
+    radial-gradient(42rem 30rem at 88% -8%, var(--vp-bg-tint-pink), transparent 62%),
+    radial-gradient(46rem 34rem at -10% 108%, var(--vp-bg-tint-blue), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* Consistent keyboard focus for every interactive element */
+:focus-visible {
+  outline: 3px solid rgb(20 120 240 / 0.35);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: rgba(20, 120, 240, 0.22);
+}
+
+/* AG Grid chrome lives in theme.css under .vp-grid (see DataGrid). */

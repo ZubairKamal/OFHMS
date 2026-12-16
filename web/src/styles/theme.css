@@ -1,0 +1,422 @@
+/* Vision Print ERP — design tokens (see design/Vision_Print_Master_Theme_Spec.md
+   and the login/dashboard mockups). Components must use these variables,
+   never hardcoded hex values. */
+
+:root {
+  /* Brand gradient: blue -> purple -> magenta */
+  --vp-blue: #1478f0;
+  --vp-cyan: #19b4f0;
+  --vp-purple: #7a3fd0;
+  --vp-magenta: #d4126e;
+  --vp-grad: linear-gradient(
+    90deg,
+    var(--vp-blue) 0%,
+    var(--vp-purple) 55%,
+    var(--vp-magenta) 100%
+  );
+  --vp-grad-soft: linear-gradient(
+    90deg,
+    rgba(20, 120, 240, 0.14),
+    rgba(122, 63, 208, 0.14),
+    rgba(212, 18, 110, 0.14)
+  );
+
+  /* Deep navy bands (sidebar / footer) */
+  --vp-navy-from: #0a2e7a;
+  --vp-navy-to: #061c4f;
+  --vp-navy-gradient: linear-gradient(160deg, var(--vp-navy-from), var(--vp-navy-to));
+  --vp-navy-ink: #e8eefc;
+  --vp-navy-muted: rgba(232, 238, 252, 0.62);
+
+  /* Status */
+  --vp-success: #1fa971;
+  --vp-warning: #f59e0b;
+  --vp-danger: #e5484d;
+  --vp-info: #1d4ed8;
+
+  /* Surfaces */
+  --vp-bg: #eef3fb;
+  --vp-bg-tint-blue: rgba(59, 130, 246, 0.14);
+  --vp-bg-tint-pink: rgba(244, 114, 182, 0.16);
+  --vp-card: rgba(255, 255, 255, 0.92);
+  --vp-card-solid: #ffffff;
+  --vp-line: #e3eaf6;
+  --vp-ink: #10224a;
+  --vp-ink-muted: #5d6b8a;
+  --vp-warning-ink: #b45309;
+  --vp-placeholder: #94a3b8;
+  --vp-input-bg: rgba(255, 255, 255, 0.9);
+  --vp-ghost-bg: rgba(255, 255, 255, 0.8);
+  --vp-ghost-bg-hover: #ffffff;
+  --vp-option-selected: rgba(20, 120, 240, 0.12);
+  --vp-primary-25: rgba(20, 120, 240, 0.06);
+
+  /* Data grid */
+  --vp-grid-header: #f1f6ff;
+  --vp-grid-hover: #eef5ff;
+  --vp-grid-selected: #dcebff;
+  --vp-radius-grid: 14px;
+
+  /* Radius */
+  --vp-radius-card: 18px;
+  --vp-radius-control: 12px;
+  --vp-radius-pill: 999px;
+
+  /* Elevation */
+  --vp-shadow-card: 0 8px 28px rgba(20, 60, 140, 0.1);
+  --vp-shadow-pop: 0 16px 48px rgba(6, 28, 79, 0.22);
+  --vp-shadow-focus: 0 0 0 3px rgba(20, 120, 240, 0.28);
+  --vp-overlay: rgba(6, 28, 79, 0.45);
+
+  /* Motion */
+  --vp-ease: cubic-bezier(0.22, 0.8, 0.3, 1);
+}
+
+/* ---------- Utility classes ---------- */
+
+/* Glass page card: white 92%, 1px line border, 18px radius, soft shadow */
+.vp-card {
+  border: 1px solid var(--vp-line);
+  border-radius: var(--vp-radius-card);
+  background: var(--vp-card);
+  box-shadow: var(--vp-shadow-card);
+  backdrop-filter: blur(10px);
+}
+
+/* Primary gradient button */
+.vp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.75rem;
+  padding: 0 1.25rem;
+  border: none;
+  border-radius: var(--vp-radius-control);
+  background: var(--vp-grad);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.18s var(--vp-ease), transform 0.12s var(--vp-ease);
+}
+.vp-btn:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+.vp-btn:active:not(:disabled) {
+  filter: brightness(0.95);
+}
+.vp-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Ghost/secondary button */
+.vp-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.75rem;
+  padding: 0 1.1rem;
+  border: 1px solid var(--vp-line);
+  border-radius: var(--vp-radius-control);
+  background: var(--vp-ghost-bg);
+  color: var(--vp-ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s var(--vp-ease), border-color 0.18s var(--vp-ease);
+}
+.vp-btn-ghost:hover:not(:disabled) {
+  background: var(--vp-ghost-bg-hover);
+  border-color: rgba(20, 120, 240, 0.4);
+}
+.vp-btn-ghost:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Text-style input matching the design spec */
+.vp-input {
+  display: flex;
+  width: 100%;
+  height: 3rem;
+  align-items: center;
+  border: 1px solid var(--vp-line);
+  border-radius: var(--vp-radius-control);
+  background: var(--vp-input-bg);
+  padding: 0 0.875rem;
+  font-size: 0.875rem;
+  color: var(--vp-ink);
+  transition: box-shadow 0.18s var(--vp-ease), border-color 0.18s var(--vp-ease);
+}
+.vp-input::placeholder {
+  color: var(--vp-placeholder);
+}
+.vp-input:focus-visible {
+  outline: none;
+  border-color: var(--vp-blue);
+  box-shadow: var(--vp-shadow-focus);
+}
+.vp-input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Status pill */
+.vp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: var(--vp-radius-pill);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.vp-pill::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+.vp-pill.ok {
+  background: rgba(31, 169, 113, 0.12);
+  color: var(--vp-success);
+}
+.vp-pill.warn {
+  background: rgba(245, 158, 11, 0.14);
+  color: var(--vp-warning-ink);
+}
+.vp-pill.bad {
+  background: rgba(229, 72, 77, 0.12);
+  color: var(--vp-danger);
+}
+.vp-pill.info {
+  background: rgba(29, 78, 216, 0.12);
+  color: var(--vp-info);
+}
+
+/* Standard keyboard-focus ring for interactive elements */
+.vp-focus:focus-visible {
+  outline: 2px solid var(--vp-blue);
+  outline-offset: 2px;
+}
+
+/* ---------- AG Grid (vp-grid) ---------- */
+.vp-grid.ag-theme-quartz {
+  --ag-font-family: var(--font-sans);
+  --ag-font-size: 13px;
+  --ag-header-background-color: var(--vp-grid-header);
+  --ag-header-foreground-color: var(--vp-ink);
+  --ag-border-color: var(--vp-line);
+  --ag-row-border-color: var(--vp-line);
+  --ag-header-column-separator-display: none;
+  --ag-row-height: 44px;
+  --ag-header-height: 46px;
+  --ag-row-hover-color: var(--vp-grid-hover);
+  --ag-selected-row-background-color: var(--vp-grid-selected);
+  --ag-input-focus-border-color: var(--vp-blue);
+  --ag-checkbox-checked-color: var(--vp-blue);
+  --ag-alpine-active-color: var(--vp-blue);
+  border-radius: var(--vp-radius-grid);
+}
+.vp-grid .ag-header-cell-text {
+  font-weight: 600;
+  color: var(--vp-ink);
+}
+/* Row action icons: visible on row hover (and always on keyboard focus) */
+.vp-grid .row-actions {
+  opacity: 0;
+  transition: opacity 0.15s var(--vp-ease);
+}
+.vp-grid .ag-row:hover .row-actions,
+.vp-grid .ag-row:focus-within .row-actions,
+.vp-grid .ag-row-hover .row-actions {
+  opacity: 1;
+}
+.vp-grid .ag-cell.ag-right-cell {
+  text-align: right;
+  justify-content: flex-end;
+}
+/* sonner toast variants */
+.vp-toast-success {
+  border-color: rgba(31, 169, 113, 0.35) !important;
+  background: rgba(31, 169, 113, 0.08) !important;
+  color: var(--vp-success) !important;
+}
+.vp-toast-error {
+  border-color: rgba(229, 72, 77, 0.35) !important;
+  background: rgba(229, 72, 77, 0.08) !important;
+  color: var(--vp-danger) !important;
+}
+.vp-toast-warning {
+  border-color: rgba(245, 158, 11, 0.4) !important;
+  background: rgba(245, 158, 11, 0.1) !important;
+  color: var(--vp-warning-ink) !important;
+}
+.vp-toast-info {
+  border-color: rgba(29, 78, 216, 0.3) !important;
+  background: rgba(29, 78, 216, 0.07) !important;
+  color: var(--vp-info) !important;
+}
+
+/* react-day-picker inside .vp-datepicker popovers */
+.vp-datepicker .rdp-root {
+  --rdp-accent-color: var(--vp-blue);
+  --rdp-accent-background-color: var(--vp-blue);
+  font-family: var(--font-sans);
+}
+.vp-datepicker .rdp-day_button {
+  border-radius: var(--vp-radius-control);
+  font-size: 0.8125rem;
+}
+.vp-datepicker .rdp-day_button:hover {
+  background: var(--vp-grid-hover);
+}
+.vp-datepicker .rdp-day_selected .rdp-day_button,
+.vp-datepicker .rdp-day_selected {
+  background: var(--vp-grad) !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+.vp-datepicker .rdp-day_today .rdp-day_button {
+  box-shadow: 0 0 0 2px var(--vp-blue);
+  color: var(--vp-blue);
+  font-weight: 700;
+}
+.vp-datepicker .rdp-nav_button:hover {
+  background: var(--vp-grid-hover);
+}
+.vp-datepicker .rdp-caption_label {
+  font-weight: 700;
+  color: var(--vp-ink);
+}
+.vp-datepicker .rdp-weekday {
+  color: var(--vp-muted);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Right-aligned money columns */
+.vp-grid .ag-cell[col-id$="Amount"],
+.vp-grid .ag-cell[col-id$="TOTAL"],
+.vp-grid .ag-cell[col-id$="Balance"],
+.vp-grid .ag-cell[col-id$="Value"],
+.vp-grid .ag-cell[col-id$="Price"],
+.vp-grid .ag-cell[col-id$="Rate"] {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print: hide toolbars/chrome; report iframe prints cleanly. */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* ===== U10 motion ===== */
+
+/* Dialogs: scale .96 -> 1 + fade, 180ms (enter only; Radix unmounts on close). */
+@keyframes vp-dialog-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+.vp-dialog-in { animation: vp-dialog-in 0.18s ease-out both; }
+
+/* Toasts: slide in from the right. Uses the `translate` property so it never
+   fights sonner's transform-based positioning/drag. */
+@keyframes vp-toast-in {
+  from { opacity: 0; translate: 24px 0; }
+  to { opacity: 1; translate: 0 0; }
+}
+[data-sonner-toast] { animation: vp-toast-in 0.18s ease-out; }
+
+/* Buttons lift 1px on hover. */
+.vp-btn,
+.vp-btn-ghost {
+  transition: translate 0.15s ease, background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+.vp-btn:hover:not(:disabled),
+.vp-btn-ghost:hover:not(:disabled) {
+  translate: 0 -1px;
+}
+.vp-btn:active:not(:disabled),
+.vp-btn-ghost:active:not(:disabled) {
+  translate: 0 0;
+}
+
+/* Login hero chips: soft float (Login only — the one allowed loop). */
+@keyframes vp-chip-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -5px; }
+}
+.vp-chip-float { animation: vp-chip-float 3.2s ease-in-out infinite; }
+
+/* ---------- Dark theme (opt-in via [data-theme="dark"], default stays light) ---------- */
+[data-theme="dark"] {
+  --vp-bg: #0a1230;
+  --vp-bg-tint-blue: rgba(20, 120, 240, 0.22);
+  --vp-bg-tint-pink: rgba(244, 114, 182, 0.14);
+  --vp-card: rgba(17, 27, 58, 0.92);
+  --vp-card-solid: #111b3a;
+  --vp-line: rgba(232, 238, 252, 0.14);
+  --vp-ink: #e8eefc;
+  --vp-ink-muted: #a3b0d0;
+  --vp-warning-ink: #fbbf24;
+  --vp-placeholder: #7d8db0;
+  --vp-input-bg: rgba(232, 238, 252, 0.06);
+  --vp-ghost-bg: rgba(232, 238, 252, 0.08);
+  --vp-ghost-bg-hover: rgba(232, 238, 252, 0.14);
+  --vp-option-selected: rgba(20, 120, 240, 0.3);
+  --vp-grid-header: rgba(232, 238, 252, 0.08);
+  --vp-grid-hover: rgba(20, 120, 240, 0.16);
+  --vp-grid-selected: rgba(20, 120, 240, 0.3);
+  --vp-shadow-card: 0 8px 28px rgba(0, 0, 0, 0.35);
+  --vp-shadow-pop: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --vp-overlay: rgba(3, 10, 30, 0.6);
+  color-scheme: dark;
+}
+
+/* Hardcoded white surfaces -> dark card surface (print layout keeps its own white). */
+[data-theme="dark"] .bg-white\/85,
+[data-theme="dark"] .bg-white\/80,
+[data-theme="dark"] .bg-white\/95,
+[data-theme="dark"] .bg-white\/90,
+[data-theme="dark"] .bg-white {
+  background-color: var(--vp-card-solid);
+}
+[data-theme="dark"] .vp-keep-white,
+[data-theme="dark"] .vp-keep-white .bg-white {
+  background-color: #fff;
+}
+[data-theme="dark"] .bg-slate-100 {
+  background-color: rgba(232, 238, 252, 0.08);
+}
+[data-theme="dark"] .text-slate-500,
+[data-theme="dark"] .text-slate-400 {
+  color: var(--vp-ink-muted);
+}
+[data-theme="dark"] .text-slate-300 {
+  color: rgba(232, 238, 252, 0.45);
+}
+/* AG Grid cell text inherits --vp-ink via the theme; keep row text readable. */
+[data-theme="dark"] .vp-grid.ag-theme-quartz {
+  --ag-data-color: var(--vp-ink);
+  --ag-foreground-color: var(--vp-ink);
+}
